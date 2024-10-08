@@ -5,10 +5,10 @@ NotebookLM is an AI-powered note-taking assistant developed by Google. It aims t
 
 Some key features of NotebookLM include:
 
-Smart Summaries: It can generate concise summaries of existing notes, helping users quickly review key points.
-Contextual Answers: Users can ask questions based on the content of their notes, and NotebookLM will provide relevant answers drawn from the notes.
-Quick Search: The tool allows users to rapidly locate specific information within their notes, understanding the context of questions to deliver the most appropriate answers.
-Automatic Associations: It can suggest related content or knowledge based on the information within the notes, helping users expand their understanding or explore new connections.
+* Smart Summaries: It can generate concise summaries of existing notes, helping users quickly review key points.
+* Contextual Answers: Users can ask questions based on the content of their notes, and NotebookLM will provide relevant answers drawn from the notes.
+* Quick Search: The tool allows users to rapidly locate specific information within their notes, understanding the context of questions to deliver the most appropriate answers.
+* Automatic Associations: It can suggest related content or knowledge based on the information within the notes, helping users expand their understanding or explore new connections.
 NotebookLM is especially useful for students, researchers, or professionals who need to manage large volumes of text. It helps reduce the time spent searching, summarizing, and organizing notes.
 [Link](https://notebooklm.google/) 
 
