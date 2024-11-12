@@ -13,8 +13,8 @@ gcloud compute networks subnets create mysubnet1 --network=myvpc1 --region=asia-
 Execute the code at google cloud shell.
 
 ```
-gcloud compute networks create myvpc1 --subnet-mode=custom
-gcloud compute networks subnets create mysubnet1 --network=myvpc1 --region=asia-east1 --range=10.0.1.0/24
+gcloud compute networks create myvpc2 --subnet-mode=custom
+gcloud compute networks subnets create mysubnet2 --network=myvpc2 --region=asia-east1 --range=10.0.2.0/24
 
 ```
 
