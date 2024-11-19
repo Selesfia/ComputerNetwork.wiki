@@ -13,7 +13,7 @@
 4. Subnet -> Edit subnet -> Give a name "asia-ast1" -> Choose region -> IPv4 range "192.168.1.0/24"
 5. Click create
 
-## Creating Firewall Rule
+## Creating Firewall Rule1
 1. Go to Network Securities -> Firewall Policies -> Create Firewall Rule
 2. Give a name "mygcp1-allow-ssh" -> Network choose "mygcp1" -> Target change to "All instances in the network" -> Source IPv4 "0.0.0.0/0"
 3. Protocols and ports -> TCP "22"
@@ -21,7 +21,7 @@
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/22-10(2).png)
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/22-10(3).png)
 
-## Creating Firewall Rule
+## Creating Firewall Rule2
 1. Go to Network Securities -> Firewall Policies -> Create Firewall Rule
 2. Give a name "mygcp2-allow-ssh" -> Network choose "mygcp2" -> Target change to "All instances in the network" -> Source IPv4 "0.0.0.0/0"
 3. Protocols and ports -> TCP "22" -> Other "icmp"
@@ -29,7 +29,7 @@
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/22-10(4).png)
 
 ## Create 2 VM 
-### (v1)
+### (VM1)
 1. Compute Engine -> New Instance
 2. Give a name "myvm-myvpc1" -> Change to N1 and Ubuntu
 3. Advance Options -> Network Interface -> Network -> Choose "mygcp1"
