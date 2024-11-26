@@ -2,7 +2,8 @@
 1. Go to google cloud console -> VM instances -> create new instance
 2. Give it a name "vm-no-publicip" -> Choose region "asia-east1(Taiwan)"
 3. Change to "N1" machine and change the boot disk to "Ubuntu"
-4. SSH and Ping 8.8.8.8
+4. In the Network interfaces section, under the External IP column, select None.
+5. SSH and Ping 8.8.8.8
 
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/19-11(1).png)
 
