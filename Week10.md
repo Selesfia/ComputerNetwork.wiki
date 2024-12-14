@@ -27,7 +27,7 @@
 
 ## Create Firewall Rule
 1. Create -> Give a name "myvpc1-allowhttp2" -> Network "myvpc1" -> Target tags "http2" -> Source IPv4 "10.0.0.0/8" -> Port "80" -> Create
-2. 1. Create -> Give a name "myvpc1-allow-hc" -> Network "myvpc1" -> Target tags "hc" -> Source IPv4 "35.191.0.0/16", "130.211.0.0/22" -> Port "80" -> Create
+2. Create -> Give a name "myvpc1-allow-hc" -> Network "myvpc1" -> Target tags "hc" -> Source IPv4 "35.191.0.0/16", "130.211.0.0/22" -> Port "80" -> Create
 
 ## Edit VM
 1. Edit myvm1 -> Disable HTTP traffic -> Network tags add "http2", "hc" -> Set external IP to "none" -> Save
