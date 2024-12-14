@@ -1,4 +1,4 @@
-# Question : The requirement is that the VM with no external ip. Steps: Instance Template -> Instance Group (Managed) —> Load Balancer. </br>
+Question : The requirement is that the VM with no external ip. Steps: Instance Template -> Instance Group (Managed) —> Load Balancer. </br>
 
 Hints: 
 1. In the instance template , you need to write some scripts to install apache server 
