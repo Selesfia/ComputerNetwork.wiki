@@ -2,21 +2,21 @@
 ## Create VM1
 1. Create new instance -> Give a name "myvm1" -> Set the zone to "asia-east1-a" -> Choose N1 machine type -> Change the OS to "Ubuntu" -> Allow HTTP traffic -> Network interfaces -> choose "myvpc1" -> At automation paste the below script -> Create
 ```
-#! [/bin](tg://bot_command?command=bin)[/bash](tg://bot_command?command=bash)
- apt update
- apt -y install apache2
- cat <<EOF > [/var](tg://bot_command?command=var)[/www](tg://bot_command?command=www)[/html](tg://bot_command?command=html)[/index](tg://bot_command?command=index).html
- <html><body><p>Linux startup script added directly. $(hostname -I) </p></body></html>
+#! /bin/bash
+apt update
+apt -y install apache2
+cat <<EOF > /var/www/html/index.html
+<html><body><p>Linux startup script added directly. $(hostname -I) </p></body></html>
 ```
 
 ## Create VM2
 1. Create new instance -> Give a name "myvm2" -> Set the zone to "asia-east1-a" -> Choose N1 machine type -> Change the OS to "Ubuntu" -> Allow HTTP traffic -> Network interfaces -> choose "myvpc1" -> At automation paste the below script -> Create
 ```
-#! [/bin](tg://bot_command?command=bin)[/bash](tg://bot_command?command=bash)
- apt update
- apt -y install apache2
- cat <<EOF > [/var](tg://bot_command?command=var)[/www](tg://bot_command?command=www)[/html](tg://bot_command?command=html)[/index](tg://bot_command?command=index).html
- <html><body><p>Linux startup script added directly. $(hostname -I) </p></body></html>
+#! /bin/bash
+apt update
+apt -y install apache2
+cat <<EOF > /var/www/html/index.html
+<html><body><p>Linux startup script added directly. $(hostname -I) </p></body></html>
 ```
 ## Create Instance Group
 1. New unmanaged instance group -> Give a name "mygroup" -> Set the zone "asia-east1-a" -> Network "myvpc1" -> Choose VM instances "myvm1" and "myvm2" -> Create
@@ -42,11 +42,11 @@
 ## Create Instance Template
 1. Give a name "my-template1" -> Set region "asia-east1" -> Machine configuration "N1" -> Change Boot disk "Ubuntu" -> Allow HTTP traffic -> Paste below script at Automation -> Create
 ```
-#! [/bin](tg://bot_command?command=bin)[/bash](tg://bot_command?command=bash)
- apt update
- apt -y install apache2
- cat <<EOF > [/var](tg://bot_command?command=var)[/www](tg://bot_command?command=www)[/html](tg://bot_command?command=html)[/index](tg://bot_command?command=index).html
- <html><body><p>Linux startup script added directly. $(hostname -I) </p></body></html>
+#! /bin/bash
+apt update
+apt -y install apache2
+cat <<EOF > /var/www/html/index.html
+<html><body><p>Linux startup script added directly. $(hostname -I) </p></body></html>
 ```
 
 ## Create Instance Group
