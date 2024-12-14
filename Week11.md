@@ -16,11 +16,11 @@
 4. Go to Advanced Option -> Management -> Automation -> and paste the below script -> Create
 
 ```
-#! [/bin](tg://bot_command?command=bin)[/bash](tg://bot_command?command=bash)
- apt update
- apt -y install apache2
- cat <<EOF > [/var](tg://bot_command?command=var)[/www](tg://bot_command?command=www)[/html](tg://bot_command?command=html)[/index](tg://bot_command?command=index).html
- <html><body><p>Linux startup script added directly. $(hostname -I) </p></body></html>
+#! /bin/bash
+apt update
+apt -y install apache2
+cat <<EOF > /var/www/html/index.html
+<html><body><p>Linux startup script added directly. $(hostname -I) </p></body></html>
 ```
 
 5. Click your VM -> Observability -> install ops agent. PS: Make sure to enable the Compute Engine, Cloud Monitoring, and Cloud Logging APIs.
