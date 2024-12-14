@@ -73,6 +73,35 @@ sleep 60
 
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/19-11(4).png)
 
+## Create Instance Group (for VM at TW zone)
+1. Create new unmanaged instance group -> Set the location the same as your VM "asia-east1-a" -> Set network and instances "default" -> Select "vm1-tw" -> Click create
+
+### Create Load Balancing (for VM at TW zone)
+1. Type of load balancer "Application Load Balancer (HTTP/HTTPS)" -> Public facing or internal "Public facing (external)" -> Global or single region deployment "Best for global workloads" -> Load balancer generation "Global external Application Load Balancer" -> Configure
+2. Go [here](https://dynv6.com/) -> Sign In/Up -> Create new zone -> Give it a name "mygcp-huzhenen.dns.army"
+3. Give a name to load balancer "lbtw" -> Give a name to frontend "frontendtw" -> Protocol "HTTPS" -> Create new certificate "certtw-2" -> Create mode "Create Google-managed certificate" -> Paste the domain name that you just created "mygcp-huzhenen.dns.army"
+4. Create backend service -> Give a name "backendtw" -> Choose the instance group that you just created -> Set the port number to 80 -> Disable Cloud CDN -> Create health check "healthcheck-tw1" -> Save -> Create backend -> Create load balancer
+
+![](https://github.com/Selesfia/ComputerNetwork/blob/main/19-11(5).png)
+
+5. Go back to dynv6 website and paste the load balancer ip address at dynv6 website IPv4 Address slot "34.8.56.120" -> Create zone
+6. Open command prompt and try to ping the domain
+
+![](https://github.com/Selesfia/ComputerNetwork/blob/main/19-11(6).png)
+![](https://github.com/Selesfia/ComputerNetwork/blob/main/19-11(7).png)
+![](https://github.com/Selesfia/ComputerNetwork/blob/main/19-11(8).png)
+
+## Create Instance Group (for VM at Central zone)
+1. Create new unmanaged instance group -> Set the location the same as your VM "us-central1-a" -> Set network and instances "default" -> Select "vm-us" -> Click create
+
+### Create Load Balancing (for VM at Central zone)
+1. Type of load balancer "Application Load Balancer (HTTP/HTTPS)" -> Public facing or internal "Public facing (external)" -> Global or single region deployment "Best for global workloads" -> Load balancer generation "Classic Application Load Balancer" -> Configure
+2. Go [here](https://dynv6.com/) -> Sign In/Up -> Create new zone -> Give it a name "mygcp-huzhenen.dns.army"
+3. Give a name to load balancer "lbus" -> Give a name to frontend "frontendus" -> Protocol "HTTP" 
+4. Create backend service -> Give a name "backendus" -> Choose the instance group that you just created -> Set the port number to 80 -> Enable Cloud CDN -> Create health check "healthcheck-tw1" -> Save -> Create backend -> Create load balancer
+
+![](https://github.com/Selesfia/ComputerNetwork/blob/main/19-11(9).png)
+
 Command : `cat /dev/zero > /dev/null` to increase traffic
 
 19/11/2024
