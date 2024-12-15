@@ -104,4 +104,6 @@ sleep 60
 
 Command : `cat /dev/zero > /dev/null` to increase traffic
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 19/11/2024
