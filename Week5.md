@@ -140,4 +140,6 @@ https://github.com/Selesfia/ComputerNetwork/blob/main/08-10(18).png
 
 https://github.com/Selesfia/ComputerNetwork/blob/main/08-10(15).png
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 08/10/2024
