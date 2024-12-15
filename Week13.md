@@ -157,4 +157,6 @@ gcloud sql instances create mydb \
 4. Back to cloud shell -> Paste the following text `gcloud sql databases create demo-db --instance=mydb, -i mydb`
 5. `gcloud sql connect mydb --user-root` -> Enter root password "admin1234"
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 03/12/2024
