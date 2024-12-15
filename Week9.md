@@ -285,4 +285,6 @@ Now try to access the webdb through load balancer external ip.
 
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/05-11(2).png)
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 05/11/2024
