@@ -20,4 +20,6 @@ Reminder: this is a 90-day 300USD$ free trial.
 
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/10-09(6).png)
 
+PS : **Please don't click the button to activate full account.** 
+
 10/09/2024
