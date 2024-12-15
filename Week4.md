@@ -86,4 +86,6 @@ Result:
 
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/01-10(1).jpg)
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 01/10/2024
