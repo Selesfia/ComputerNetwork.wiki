@@ -80,4 +80,6 @@ Result:
 
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/24-09(16).png)
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 24/09/2024
