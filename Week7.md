@@ -63,4 +63,6 @@
 
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/22-10(8).png)
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 22/10/2024
