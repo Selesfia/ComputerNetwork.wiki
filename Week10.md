@@ -71,4 +71,6 @@ cat <<EOF > /var/www/html/index.html
 
 ![](https://github.com/Selesfia/ComputerNetwork/blob/main/12-11(7).png)
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 12/11/2024
