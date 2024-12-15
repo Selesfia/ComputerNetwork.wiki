@@ -27,4 +27,6 @@ cat <<EOF > /var/www/html/index.html
 
 ## 
 
+**PS : Remember to delete the resources that you created if you don't use it anymore.**
+
 26/11/2024
