@@ -16,7 +16,7 @@ PRIMARY KEY (id)
 );
 ```
 
-4. On (CloudShell2) -> `mkdir cf_mysql` ->`cd_mysql` -> Make main.py file `cat > main.py` -> `vim main.py` -> paste the following text -> :wq (to exit vim). **Remember to change the project id**
+4. On (CloudShell2) -> `mkdir cf_mysql` ->`cd_mysql` -> Make main.py file `cat > main.py` -> `vim main.py` -> paste the following text -> esc :wq (to exit vim). **Remember to change the project id**
 
 ```
 import sqlalchemy
@@ -56,7 +56,7 @@ def writeToSql(request):
    return 'ok'
 ``` 
 
-5. Make requirements.txt file `cat > requirements.txt` -> `vim requirements.txt` -> paste the following text -> :wq (to exit vim)
+5. Make requirements.txt file `cat > requirements.txt` -> `vim requirements.txt` -> paste the following text -> esc :wq (to exit vim)
 
 ```
 SQLAlchemy==1.3.12
@@ -97,7 +97,7 @@ flask
 ```
 
 12. Back to CloudShell2 -> `gcloud app deploy` -> `gcloud app browse -s myflask` -> Click the link
-13. `vim app.yaml` -> ：wq to exit vim
+13. `vim app.yaml` -> ：esc wq to exit vim
 
 ```
 runtime: python39
@@ -220,7 +220,7 @@ service: iris-predict
 ## Docker
 1. Open Cloud Shell -> `sudo docker run hello-world` -> `sudo docker images` -> `sudo docker ps` -> `sudo docker ps -a`
 2. Go [here](https://hub.docker.com/) , search apache2 -> Copy the Dcoker Pull Command
-3. Back to cloud shell -> `sudo docker pull ubuntu/apache2` -> `sudo docker -d -p 8080:80 ubuntu/apache2` -> `sudo docker ps` -> `mkdir test-dockerfile` -> `cd test-dockerfile/` -> `vim Dockerfile` -> :wq to exit vim
+3. Back to cloud shell -> `sudo docker pull ubuntu/apache2` -> `sudo docker -d -p 8080:80 ubuntu/apache2` -> `sudo docker ps` -> `mkdir test-dockerfile` -> `cd test-dockerfile/` -> `vim Dockerfile` -> esc :wq to exit vim
 
 ```
 FROM centos:centos7
