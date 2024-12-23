@@ -2,7 +2,7 @@
 Google Cloud Datastore is a NoSQL document database designed to provide automatic scaling, high performance, and ease of application development. As a fully managed service, it abstracts the complexities of database management, allowing developers to focus on building applications. Key features include support for ACID transactions, ensuring data consistency; schema-less data storage, offering flexibility in data modeling; and built-in query capabilities for efficient data retrieval
 
 ## Python Code Example
-### Inserting Data in Native Mode
+### Inserting Data in Native Mode (Firestore)
 
 ```
 from google.cloud import firestore
