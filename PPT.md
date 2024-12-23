@@ -1,4 +1,5 @@
 # NoSQL Database
+Google Cloud Datastore is a NoSQL document database designed to provide automatic scaling, high performance, and ease of application development. As a fully managed service, it abstracts the complexities of database management, allowing developers to focus on building applications. Key features include support for ACID transactions, ensuring data consistency; schema-less data storage, offering flexibility in data modeling; and built-in query capabilities for efficient data retrieval
 
 ## Python Code Example
 ### Inserting Data in Native Mode
@@ -105,5 +106,7 @@ https://github.com/googleapis/google-cloud-datastore
 https://github.com/GoogleCloudPlatform/python-docs-samples/blob/main/datastore/cloud-client/snippets.py
 https://stackoverflow.com/questions/39062334/google-cloud-datastore-api-in-python-code
 https://stackoverflow.com/questions/63791732/writing-a-python-script-to-fetch-content-of-a-datastore-entity-in-gcp
+
+[Canva PPT](https://www.canva.com/design/DAGZ5w8bxLw/pyEFfLiIhE_2-20CvFnOyA/edit?utm_content=DAGZ5w8bxLw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 22/12/2024
